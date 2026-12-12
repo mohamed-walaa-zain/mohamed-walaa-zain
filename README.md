@@ -16,3 +16,4 @@ Backend developer in Egypt (PHP/Laravel, NestJS) with a B.Sc. in Artificial Inte
 #### Tools
 
 PHP · Laravel · TypeScript · NestJS · Next.js · Node.js · Python · SQL (MySQL, PostgreSQL) · Docker · AWS · Nginx · CI/CD · PHPUnit · Pest · Git
+
