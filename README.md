@@ -8,10 +8,12 @@ Backend developer in Egypt (PHP/Laravel, NestJS) with a B.Sc. in Artificial Inte
 
 | Project | What it is | Links |
 |---|---|---|
-| **PharmaFlow** | Arabic/English pharmacy system: expiry-first batch stock, POS, returns, 4 roles, 60 tests. NestJS, Next.js, Prisma, PostgreSQL. | [Demo](https://pharmaflow-wheat.vercel.app) · [Code](https://github.com/mohamed-walaa-zain/pharmaflow) |
-| **MVP Bank** | Simulated banking API: exact money, atomic balances, safe retries. 17 documented operations, 154 backend tests. Laravel + React. | [Demo](https://mvp-bank.vercel.app) · [Code](https://github.com/mohamed-walaa-zain/mvp-bank) |
-| **MASR Security** | Bilingual Laravel e-commerce store with bulk pricing and Paymob payments. Lighthouse 99 homepage. | [Site](https://masr-security.vercel.app) · [Code](https://github.com/mohamed-walaa-zain/Masr-Security) |
-| **Order App** | Laravel food-ordering API with customer, restaurant owner and admin roles. | [Demo](https://mohamed-walaa-zain.github.io/My-Portfolio/demos/order-app/) · [Code](https://github.com/mohamed-walaa-zain/Order-App) |
+| **PharmaFlow** | Arabic/English pharmacy system: expiry-first batch stock, POS, returns, 4 roles. 60 tests, run on every change. NestJS, Next.js, Prisma, PostgreSQL. | [Demo](https://pharmaflow-wheat.vercel.app) · [Code](https://github.com/mohamed-walaa-zain/pharmaflow) |
+| **MVP Bank** | Simulated banking API: exact money, atomic balances, safe retries. 17 documented operations, 209 tests. Laravel + React. | [Demo](https://mvp-bank.vercel.app) · [Code](https://github.com/mohamed-walaa-zain/mvp-bank) |
+| **MASR Security** | Bilingual Laravel e-commerce store with bulk pricing and Paymob payments (sandbox). 532 tests. | [Site](https://masr-security.vercel.app) · [Code](https://github.com/mohamed-walaa-zain/Masr-Security) |
+| **Order App** | Laravel food-ordering API with customer, restaurant owner and admin roles, and live delivery tracking. 71 tests. | [Demo](https://mohamed-walaa-zain.github.io/My-Portfolio/demos/order-app/) · [Code](https://github.com/mohamed-walaa-zain/Order-App) |
+
+Test counts are from a full run on 16 December 2026.
 
 #### Tools
 
